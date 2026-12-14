@@ -1,0 +1,7 @@
+file1_old.txt 2109
+file2_old.txt 20
+file3_old.txt 15
+file4_old.txt 16
+file5_old.txt 17
+file_old.txt 0
+Povprečna dolžina: 362

@@ -1,0 +1,33 @@
+    1  cd lab04
+    2  touch hello.sh
+    3  nano hello.sh
+    4  chmod +x hello.sh
+    5  ls -l
+    6  ./hello.sh
+    7  touch user_input.sh
+    8  nano user_input.sh
+    9  ./user_input.sh
+   10  chmod +x user_input.sh
+   11  ./user_input.sh
+   12  touch greet.sh
+   13  nano great.sh
+   14  cat greet.sh
+   15  chmod +x great.sh
+   16  ./great.sh Filipp
+   17  nano math.sh
+   18  chmod +x math.sh
+   19  ./math.shđ
+   20  ./math.sh
+   21  nano compare.sh
+   22  chmod +x compare.sh
+   23  ./compare.sh
+   24  nano compare.sh
+   25  ./compare.sh
+   26  nano compare.sh
+   27  ./compare.sh
+   28  nano for_loop.sh
+   29  chmod +x for_loop.sh
+   30  ./for_loop.sh
+   31  nano while_loop.sh
+   32  bash while_loop.sh
+   33  history > filip_jursinic_lab04.txt

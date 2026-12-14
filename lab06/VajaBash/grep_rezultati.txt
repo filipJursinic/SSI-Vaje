@@ -1,0 +1,2 @@
+VajaBash/file2_old.txt:Poglejte me z grep.
+VajaBash/file1_old.txt:Vsebina za iskanje z grep.

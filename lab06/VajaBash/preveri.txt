@@ -1,0 +1,69 @@
+Naloga 1: Ustvarjanje datotek - Uspešno
+Naloga 2: Preimenovanje datotek - Uspešno
+Naloga 3: Izpis direktorija - Uspešno
+Naloga 4: Dodajanje vsebin v datoteke - Uspešno
+Naloga 5.1: Uporaba grep - Uspešno
+Naloga 5.2: Uporaba find - Uspešno
+Naloga 5.3: Uporaba wc - Ni uspelo
+Naloga 5.4: Uporaba bc -l - Uspešno
+Naloga 5.5: Uporaba tr - Uspešno
+Naloga 6.1: Uporaba head - Uspešno
+Naloga 6.2: Uporaba tail - Uspešno
+Naloga 7.1: Poprečna dolžina vrstice 1 - Ni uspelo
+Naloga 7.2: Poprečna dolžina vrstice 2 - Ni uspelo
+Naloga 7.3: Poprečna dolžina vrstice 3 - Ni uspelo
+Naloga 7.4: Poprečna dolžina vrstice 4 - Ni uspelo
+Naloga 7.5: Poprečna dolžina vrstice 5 - Ni uspelo
+Naloga 7.6: Poprečna dolžina vrstice 6 - Ni uspelo
+Naloga 7.7: Poprečna dolžina vrstice 7 - Ni uspelo
+Naloga 8: Obstaja datoteka arhiv.zip - Uspešno
+Izpis vsebine
+VajaBash/file1_old.txt
+Vsebina za iskanje z grep.
+Cillum ipsum ullamco jowl.  Spare ribs dolore consequat, mortadella prosciutto aliquip tri-tip ipsum nisi labore ham hock occaecat.  Officia shoulder ad beef ribs, commodo ullamco flank pork chop dolor.  Do meatball proident dolore hamburger.  Porchetta fatback esse nulla turkey.  Cillum andouille turkey dolor officia tempor ea qui beef ribs ullamco.
+
+Lorem pork voluptate, commodo exercitation duis drumstick labore brisket ipsum turducken in bresaola biltong.  Pork belly in ad pork.  Et proident kielbasa, meatball officia ribeye ipsum consequat aliquip tongue duis elit dolor t-bone porchetta.  Cow alcatra rump, brisket chuck bacon laborum do.
+
+Ut incididunt ut, landjaeger fatback deserunt pariatur esse aliqua irure.  Beef andouille anim est esse deserunt turkey flank sausage fugiat.  Corned beef id filet mignon spare ribs pariatur kevin aliquip beef t-bone magna dolore.  Meatball pork laboris tri-tip pork belly magna pariatur esse qui doner frankfurter anim ad ham.  Bacon mollit meatloaf turducken, shoulder cupidatat hamburger aliquip swine in dolore sirloin beef ribs proident.
+
+Fugiat dolore ad laboris beef in, exercitation nulla polony ut shoulder pancetta.  Aute eiusmod tempor fatback, ribeye cillum ad.  Minim ullamco rump proident jowl tongue ground round lorem labore elit laboris ea veniam.  Ut burgdoggen enim short loin sausage pork belly aliqua tempor kevin adipisicing strip steak.  Pastrami minim voluptate, in burgdoggen pork chop short loin beef laboris hamburger ribeye.  Bacon frankfurter pork belly incididunt, andouille proident voluptate non ut sirloin pancetta tri-tip ut deserunt dolore.
+
+Sausage exercitation fugiat pork belly in quis capicola buffalo enim consectetur picanha sint pariatur ut.  Turducken pastrami picanha, flank ut ex chuck venison jerky consequat beef ribs kevin.  In landjaeger mortadella salami cow, ad hamburger ball tip esse sed proident.  Meatloaf reprehenderit exercitation, magna shankle buffalo pork loin nulla sint.  Meatloaf tri-tip aliqua occaecat, beef kevin shankle hamburger id short loin incididunt nostrud.VajaBash/file2_old.txt
+Poglejte me z grep.
+VajaBash/file3_old.txt
+Šteje me z wc.
+VajaBash/file4_old.txt
+Računam s bc -l
+VajaBash/file5_old.txt
+SpreminjAm s tr.
+VajaBash/file_old.txt
+bc_datoteke.txt
+VajaBash/file4_old.txt
+grep_rezultati.txt
+VajaBash/file2_old.txt:Poglejte me z grep.
+VajaBash/file1_old.txt:Vsebina za iskanje z grep.
+kvadratni_koren.txt
+4.00000000000000000000
+povprecna_dolzina.txt
+file1_old.txt 2109
+file2_old.txt 20
+file3_old.txt 15
+file4_old.txt 16
+file5_old.txt 17
+file_old.txt 0
+Povprečna dolžina: 362
+preveri.txt
+prve_dve_vrstici.txt
+Vsebina za iskanje z grep.
+Cillum ipsum ullamco jowl.  Spare ribs dolore consequat, mortadella prosciutto aliquip tri-tip ipsum nisi labore ham hock occaecat.  Officia shoulder ad beef ribs, commodo ullamco flank pork chop dolor.  Do meatball proident dolore hamburger.  Porchetta fatback esse nulla turkey.  Cillum andouille turkey dolor officia tempor ea qui beef ribs ullamco.
+seznam_datotek.txt
+file1_old.txt
+file2_old.txt
+file3_old.txt
+file4_old.txt
+file5_old.txt
+file_old.txt
+stevilo_besed_file3.txt
+4 VajaBash/file3_old.txt
+zadnje_tri_vrstice.txt
+Poglejte me z grep.

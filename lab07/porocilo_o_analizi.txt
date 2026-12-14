@@ -1,0 +1,18 @@
+Skripta ni našla nobene napake ali neuspele prijave in sicer, ker datoteki syslog in auth na sistemu ne obstajata.
+V kontejnerju ne teče storitev za beleženje (rsyslog), zato se sistemski dogokdi in prijave ne zapisujejo.
+
+1. Analiza sporočil iz dmesg
+Pregledanih je bilo zadnjih 50 sporočil jedra, povezanih z napravami. Vsa so iz zagona sistema in iz priklopa loop naprav:
+- Sistem je zaznal, da teče kot virtualni stroj Hyper-V (Hyper-V Virtual Machine detected, Detected virtualization microsoft)
+- Pravilno so bili priklopljeni trije diski (sda, sdb, sdc), CD-ROM enota (sr0) in generične SCSI naprave (sg0 do sg3)
+- Zaznane so bile vhodne naprave: tipkovnica, PS/2 in Vmbus miška ter TrackPoint
+- Korenski datotečni sistem (ext4) je bil priklopljen brez napak
+- Loop naprave (loop0 do loop5) so dobile velikost, kar je običajno pri priklopu slik datotečnih sistemov v kontejnerskem okolju
+- Mrežna kartica Mellanox (mlx5_core) je bila uspešno omogočena
+
+2. Učinkovitost sistema in varnostna tveganja
+- Manjkajoče beleženje
+	- Ker rsyslog ne teče, sistem ne beleži prijav, uporabe sudo ali sistemskih napak
+	- Napadalec bi lahko poskušal ugibati gesla ali zlorabiti pravice, ne da bi za tem ostala sled
+- Strojna oprema in jedro: v dmesg ni napak, vse naprave so pravilno nameščene
+- Paketi: V zadnjih 7 dneh ni bil nameščen ali posodobljen noben paket. 

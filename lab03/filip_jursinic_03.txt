@@ -1,0 +1,40 @@
+    1  ls
+    2  cd lab03
+    3  seq 1 100 > numbers.txt
+    4  cat numbers.txt
+    5  wc -l numbers.txt
+    6  sort -nr numbers.txt > numbers_sorted.txt
+    7  grep -E '9[1-9]100' numbers_sorted.txt
+    8  figlet maj krajnc
+    9  find . -maxdepth 1 -type f -name "*.txt"
+   10  echo "2+2" > math.results.txt
+   11  rm math.results.txt
+   12  echo "2+2" > math_results.txt
+   13  echo "3*5" >> math_results.txt
+   14  echo "10/4" >> math_results.txt
+   15  echo "2+2" | bc >> math_results.txt
+   16  sudo apt install bc
+   17  echo "2+2" | bc >> math_results.txt
+   18  echo "3*5" | bc >> math_results.txt
+   19  echo "10/4" | bc >> math_results.txt
+   20  cat math_results.txt
+   21  seq 1 10 > seq1.txt
+   22  seq 1 10 > seq2.txt
+   23  paste seq1.txt seq1.txt > combined.txt
+   24  grep "5" combined.txt
+   25  [ -f combined.txt ] && echo "Datoteka je bila uspešno ustvarjena"
+   26  wc combined.txtđ
+   27  wc combined.txt
+   28  grep "7" combined.txt | wc -l
+   29  cat combined.txt
+   30  grep "7" combined.txt
+   31  grep "7" combined.txt 
+   32  grep "7" combined.txt | wc -l
+   33  grep "7" combined.txt && wc -l combined.txt 
+   34  grep "7" combined.txt &&  grep "7" | wc -l combined.txt 
+   35  grep "7" combined.txt | wc -l
+   36  grep "7" combined.txt
+   37  grep "7" combined.txt | wc -l
+   38  grep "7" combined.txt | wc -c
+   39  grep "7" combined.txt | wc -l
+   40  history > filip_jursinic_03.txt

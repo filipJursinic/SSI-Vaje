@@ -1,0 +1,4 @@
+Vsota: 144
+Povprečje: 0
+Vsota: 15
+Povprečje: 3

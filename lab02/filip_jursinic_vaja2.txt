@@ -1,0 +1,27 @@
+    1  ls
+    2  cd lab02
+    3  ls
+    4  ls -l test.txt
+    5  chmod a-w test.txt
+    6  ls -l test.txt
+    7  chmod 700 test.txt
+    8  ls -l test.txt
+    9  mkdir my_folder
+   10  chmod u=rw,g=rx,o= my_folder
+   11  mkdir project
+   12  touch project/file1.txt project/file2.txt
+   13  chmod -R 666 project
+   14  sudo chmod -R 666 project
+   15  mkdir archive_test
+   16  touch archive_test/file1.txt archive_test/file2.txt archive_test/file3.txt
+   17  zip -r archive.zip archive_test
+   18  zip -l archive.zip
+   19  unzip archive.zip -d extracted_archive
+   20  mkdir tar_test
+   21  touch tar_test/file1.txt tar_test/file2.txt
+   22  tar -cvf archive.tar tar_test
+   23  head long_text.txt
+   24  head -n 20 long_text.txt
+   25  tail long_text.txt
+   26  tail -n 5 long_text.txt
+   27  history > filip_jursinic_vaja2.txt

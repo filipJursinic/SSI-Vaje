@@ -1,0 +1,101 @@
+    1  uname -a
+    2  free -h
+    3  df -h
+    4  ls
+    5  cd lab01
+    6  .
+    7  ..
+    8  cd
+    9  ls
+   10  pwd
+   11  cd /
+   12  ls
+   13  cd home
+   14  ls
+   15  ls -l
+   16  cd /workspaces/SSI_Vaje
+   17  cd /workspaces
+   18  ls
+   19  cd SSI-Vaje
+   20  pwd
+   21  cd lab01
+   22  mkdir test
+   23  ls
+   24  ls -l
+   25  cd test
+   26  ls
+   27  mkdir mapa
+   28  ls
+   29  ls -l
+   30  touch mapa
+   31  ls -l
+   32  ls
+   33  touch file
+   34  ls -l
+   35  cd mapa/
+   36  touch text.txt
+   37  ls -l
+   38  cd ..
+   39  ls
+   40  nano file
+   41  cat file
+   42  echo "test" >> file
+   43  cat file
+   44  echo "Vaja" > file
+   45  cat file
+   46  cd ..
+   47  pwd
+   48  ls
+   49  cd SSI-Vaje
+   50  pwd
+   51  ls
+   52  cd lab01
+   53  mkdir vaja1
+   54  ls
+   55  cd vaja1
+   56  touch vaja1.txt
+   57  la
+   58  sudo apt install ping
+   59  nano vaja1
+   60  cat vaja1.txt
+   61  cat vaja1
+   62  sudo apt update
+   63  sudo apt install iputils-ping
+   64  cat vaja1
+   65  ls /
+   66  ls -h
+   67  ls -lh
+   68  touch log.txt
+   69  ls
+   70  ls > log.txt
+   71  cat log
+   72  ls
+   73  cat log.txt
+   74  df -h >> log.txt
+   75  cat loig.txt
+   76  cat log.txt
+   77  ping -c 5 vss.scv.si
+   78  echo "152.89.235.50" >> vaja1.txt
+   79  cat vaja1-txt
+   80  cat vaja1.txt
+   81  touch filip_jursinic_vaja1_1.txt
+   82  ls
+   83  history
+   84  nano filip_jursinic_vaja1_1.txt
+   85  cat vaja1.txt
+   86  cat vaja1
+   87  uname -a system_info.txt
+   88  touch system_info.txt
+   89  uname -a system_info.txt
+   90  uname -a > system_info.txt
+   91  cat system_info.txt 
+   92  date >> system_info.txt
+   93  who >> system_info.txt
+   94  cat system_info.txt
+   95  who >> system_info.txt
+   96  cat system_info.txt
+   97  uptime >> system_info.txt
+   98  cat system_info.txt
+   99  cat /etc/passwd > user_list.txt
+  100  cat user_list.txt
+  101  history > filip_jursinic_vaja1_2.txt

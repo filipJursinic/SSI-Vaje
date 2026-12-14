@@ -1,0 +1,172 @@
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ ps aux
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+codespa+       1  0.0  0.0   1136   684 ?        Ss   14:38   0:00 /sbin/docker-init -- /bin/sh -c echo Container started trap "exit 0" 15 /usr/local/share/ssh-init.sh /us
+codespa+       7  0.0  0.0   2800  1876 ?        S    14:38   0:00 /bin/sh -c echo Container started trap "exit 0" 15 /usr/local/share/ssh-init.sh /usr/local/share/docker-
+root          35  0.0  0.0  12016  3112 ?        Ss   14:38   0:00 sshd: /usr/sbin/sshd [listener] 0 of 10-100 startups
+root          66  0.0  0.6 1827508 49528 ?       Sl   14:38   0:01 /usr/bin/containerd --config /etc/containerd/config.toml
+root          67  0.0  1.1 1958788 93708 ?       Sl   14:38   0:01 dockerd --containerd /run/containerd/containerd.sock --dns 168.63.129.16
+codespa+     198  0.0  0.0   2800  1804 ?        Ss   14:38   0:00 /bin/sh
+root         217  0.0  0.0   2800  1800 ?        Ss   14:38   0:00 /bin/sh
+codespa+     625  0.0  0.0   2800  1988 ?        Ss   14:38   0:00 sh /home/codespace/.vscode-remote/bin/c1c08d4bc39acf595a956a93846b9cd257d466af/bin/code-server --log tra
+codespa+     634  0.3  2.2 1814932 180136 ?      Sl   14:38   0:08 /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/node /vscode/bin/linux-x64/c1c08d4bc39acf
+codespa+     676  1.5  5.0 18810948 406888 ?     Sl   14:38   0:32 /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/node --dns-result-order=ipv4first /vscode
+codespa+     690  0.0  0.7 1663184 60320 ?       Sl   14:38   0:00 /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/node /vscode/bin/linux-x64/c1c08d4bc39acf
+codespa+     869  0.2  1.0 1544288 84288 ?       Sl   14:39   0:04 /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/node /vscode/bin/linux-x64/c1c08d4bc39acf
+codespa+     880  0.0  0.1  13152  9528 pts/1    Ss   14:39   0:00 /bin/bash --init-file /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/out/vs/workbench/co
+codespa+    1467  0.0  0.0   2800  1884 ?        Ss   14:39   0:00 /bin/sh
+root        1506  0.0  0.0   2800  1972 ?        Ss   14:39   0:00 /bin/sh
+codespa+    2161  0.0  1.0 1505668 85212 ?       Sl   14:40   0:00 /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/node /vscode/bin/linux-x64/c1c08d4bc39acf
+codespa+   17882  0.0  0.0   6112  2144 ?        S    15:13   0:00 sleep 1
+codespa+   17884  0.0  0.0  11328  4584 pts/1    R+   15:13   0:00 ps aux
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ ps -u "$USER"
+    PID TTY          TIME CMD
+      1 ?        00:00:00 docker-init
+      7 ?        00:00:00 sh
+    198 ?        00:00:00 sh
+    625 ?        00:00:00 sh
+    634 ?        00:00:08 MainThread
+    676 ?        00:00:32 MainThread
+    690 ?        00:00:00 MainThread
+    869 ?        00:00:04 MainThread
+    880 pts/1    00:00:00 bash
+   1467 ?        00:00:00 sh
+   2161 ?        00:00:00 MainThread
+  18021 ?        00:00:00 sleep
+  18050 ?        00:00:00 sh
+  18051 ?        00:00:00 cpuUsage.sh
+  18055 ?        00:00:00 sleep
+  18057 pts/1    00:00:00 ps
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ top
+top - 15:13:47 up 40 min,  0 user,  load average: 0.60, 0.34, 0.45
+Tasks:  21 total,   1 running,  20 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  3.7 us,  2.0 sy,  0.0 ni, 94.3 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7941.3 total,    286.1 free,   1930.9 used,   6104.4 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   6010.4 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND                                                                                             
+    676 codespa+  20   0   17.9g 406892  66348 S   1.0   5.0   0:32.91 MainThread                                                                                          
+     66 root      20   0 1827508  49528  34980 S   0.3   0.6   0:01.12 containerd                                                                                          
+    634 codespa+  20   0 1815444 180256  56836 S   0.3   2.2   0:08.20 MainThread                                                                                          
+    869 codespa+  20   0 1544544  84324  50852 S   0.3   1.0   0:04.52 MainThread                                                                                          
+   2161 codespa+  20   0 1505668  85212  50776 S   0.3   1.0   0:00.32 MainThread                                                                                          
+      1 codespa+  20   0    1136    684    632 S   0.0   0.0   0:00.08 docker-init                                                                                         
+      7 codespa+  20   0    2800   1876   1764 S   0.0   0.0   0:00.52 sh                                                                                                  
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ top
+top - 15:14:12 up 41 min,  0 user,  load average: 0.40, 0.31, 0.44
+Tasks:  18 total,   1 running,  17 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  6.2 us,  4.7 sy,  0.0 ni, 88.9 id,  0.2 wa,  0.0 hi,  0.0 si,  0.0 st 
+MiB Mem :   7941.3 total,    268.3 free,   1947.6 used,   6105.5 buff/cache     
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   5993.6 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND                                                                                             
+    676 codespa+  20   0   17.9g 406900  66348 S   1.0   5.0   0:33.16 MainThread                                                                                          
+    634 codespa+  20   0 1815700 180568  56836 S   0.3   2.2   0:08.28 MainThread                                                                                          
+      1 codespa+  20   0    1136    684    632 S   0.0   0.0   0:00.08 docker-init                                                                                         
+      7 codespa+  20   0    2800   1876   1764 S   0.0   0.0   0:00.52 sh                                                                                                  
+     35 root      20   0   12016   3112   1976 S   0.0   0.0   0:00.00 sshd                                                                                                
+     66 root      20   0 1827508  49528  34980 S   0.0   0.6   0:01.12 containerd                                                                                          
+     67 root      20   0 1958788  93708  69088 S   0.0   1.2   0:01.46 dockerd                                                                                             
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ kill 676
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ ps aux | grep bash
+codespa+     880  0.0  0.1  13152  9532 pts/1    Ss   14:39   0:00 /bin/bash --init-file /vscode/bin/linux-x64/c1c08d4bc39acf595a956a93846b9cd257d466af/out/vs/workbench/contrib/terminal/common/scripts/shellIntegration-bash.sh
+codespa+   19217  0.0  0.0   7080  2296 pts/1    S+   15:14   0:00 grep --color=auto bash
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ sudo adduser student1
+info: Adding user `student1' ...
+info: Selecting UID/GID from range 1000 to 59999 ...
+info: Adding new group `student1' (1002) ...
+info: Adding new user `student1' (1002) with group `student1 (1002)' ...
+info: Creating home directory `/home/student1' ...
+info: Copying files from `/etc/skel' ...
+New password: 
+Retype new password: 
+passwd: password updated successfully
+Changing the user information for student1
+Enter the new value, or press ENTER for the default
+        Full Name []: Janes Novak
+        Room Number []: 1
+        Work Phone []: 000111222
+        Home Phone []: 222111000
+        Other []: Rad ima jabolka
+Is the information correct? [Y/n] Y
+info: Adding new user `student1' to supplemental / extra groups `users' ...
+info: Adding user `student1' to group `users' ...
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ id student1
+uid=1002(student1) gid=1002(student1) groups=1002(student1),100(users)
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ sudo groupadd studenti
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ sudo usermod -aG studenti student1
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ groups studenti1
+groups:  studenti1 : no such user
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ groups student1
+student1 : student1 users studenti
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ sudo passwd student1
+New password: 
+Retype new password: 
+passwd: password updated successfully
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ sudo passwd -S student1
+student1 P 2026-12-14 0 99999 7 -1
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ su - student1
+Password: 
+rm: cannot remove '/usr/local/share/nvm/current': Permission denied
+student1@codespaces-a44560:/workspaces/SSI-Vaje$ sudo usermod -aG sudo student1
+[sudo] password for student1: 
+student1 is not in the sudoers file.
+student1@codespaces-a44560:/workspaces/SSI-Vaje$ sudo usermod -aG sudo student1
+[sudo] password for student1: 
+student1 is not in the sudoers file.
+student1@codespaces-a44560:/workspaces/SSI-Vaje$ groups student1
+student1 : student1 users studenti
+student1@codespaces-a44560:/workspaces/SSI-Vaje$ sudo -l -U studenti
+sudo: unknown user studenti
+student1@codespaces-a44560:/workspaces/SSI-Vaje$ sudo -l -U student1
+[sudo] password for student1: 
+Sorry, user student1 is not allowed to execute 'list' as student1 on codespaces-a44560.
+student1@codespaces-a44560:/workspaces/SSI-Vaje$ exit
+logout
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ sudo usermod -aG sudo student1
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ groups student1
+student1 : student1 sudo users studenti
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ sudo -l -U student1
+Matching Defaults entries for student1 on codespaces-a44560:
+    env_reset, mail_badpass, secure_path=/usr/local/sbin\:/usr/local/bin\:/usr/sbin\:/usr/bin\:/sbin\:/bin\:/snap/bin, use_pty,
+    secure_path=/home/codespace/.dotnet\:/home/codespace/nvm/current/bin\:/home/codespace/.php/current/bin\:/home/codespace/.python/current/bin\:/home/codespace/java/current/bin\:/home/codespace/.ruby/current/bin\:/usr/local/sbin\:/usr/local/bin\:/usr/sbin\:/usr/bin\:/sbin\:/bin\:/usr/local/bin\:/usr/local/share\:/home/codespace/.local/bin\:/home/codespace/.dotnet\:/home/codespace/nvm/current/bin\:/home/codespace/.php/current/bin\:/home/codespace/.python/current/bin\:/home/codespace/java/current/bin\:/home/codespace/.ruby/current/bin\:/home/codespace/.local/bin\:/usr/local/python/current/bin\:/usr/local/py-utils/bin\:/usr/local/jupyter\:/usr/local/oryx\:/usr/local/go/bin\:/go/bin\:/usr/local/sdkman/bin\:/usr/local/sdkman/candidates/java/current/bin\:/usr/local/sdkman/candidates/gradle/current/bin\:/usr/local/sdkman/candidates/maven/current/bin\:/usr/local/sdkman/candidates/ant/current/bin\:/usr/local/share/rbenv/shims\:/usr/local/share/rbenv/bin\:/usr/local/rubies/current/bin\:/usr/local/php/current/bin\:/opt/conda/bin\:/usr/local/share/nvm/current/bin\:/usr/local/hugo/bin\:/usr/local/sbin\:/usr/local/bin\:/usr/sbin\:/usr/bin\:/sbin\:/bin\:/usr/share/dotnet
+
+User student1 may run the following commands on codespaces-a44560:
+    (ALL : ALL) ALL
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ sudo passwd -l student1
+passwd: password changed.
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ sudo passwd -S student1
+student1 L 2026-12-14 0 99999 7 -1
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ su - student1
+Password: 
+su: Authentication failure
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ sudo passwd -u student1
+passwd: password changed.
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ sudo adduser testni_uporabnik
+info: Adding user `testni_uporabnik' ...
+info: Selecting UID/GID from range 1000 to 59999 ...
+info: Adding new group `testni_uporabnik' (1004) ...
+info: Adding new user `testni_uporabnik' (1004) with group `testni_uporabnik (1004)' ...
+info: Creating home directory `/home/testni_uporabnik' ...
+info: Copying files from `/etc/skel' ...
+New password: 
+Retype new password: 
+passwd: password updated successfully
+Changing the user information for testni_uporabnik
+Enter the new value, or press ENTER for the default
+        Full Name []: Testni Uporabnik
+        Room Number []: /
+        Work Phone []: /
+        Home Phone []: /
+        Other []: /
+Is the information correct? [Y/n] Y
+info: Adding new user `testni_uporabnik' to supplemental / extra groups `users' ...
+info: Adding user `testni_uporabnik' to group `users' ...
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ id testni_uporabnik
+uid=1004(testni_uporabnik) gid=1004(testni_uporabnik) groups=1004(testni_uporabnik),100(users)
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ sudo deluser testni_uporabnik
+warn: `/usr/bin/crontab' not executed. Skipping crontab removal. Package `cron' required.
+info: Removing user `testni_uporabnik' ...
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ sudo rm -rf /home/testni_uporabnik
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ sudo deluser --remove-home testni_uporabnik
+fatal: The user `testni_uporabnik' does not exist.
+@filipJursinic 'ú /workspaces/SSI-Vaje/lab07 (main) $ 0è–

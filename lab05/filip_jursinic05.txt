@@ -1,0 +1,14 @@
+    1  cd lab05
+    2  nano system_info.sh
+    3  chmod +x system_info.sh
+    4  ./system_info.sh
+    5  bash system_info.sh
+    6  nano grades.sh
+    7  chmod +x grades.sh
+    8  ./grades.sh
+    9  nano fakulteta.sh
+   10  chmod +x fakulteta.sh
+   11  ./fakulteta.sh
+   12  nano max_number.sh
+   13  history
+   14  history > lab05/filip_jursinic05.txt
