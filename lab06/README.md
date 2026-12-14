@@ -82,9 +82,9 @@ echo "Vsebina za iskanje z grep." >> VajaBash/file1_old.txt
 in to **dopiši** v `file1_old.txt`:
 
 ```bash
-wget -qO- http://metaphorpsum.com/paragraphs/3/5 >> VajaBash/file1_old.txt
+wget -qO- 'https://baconipsum.com/api/?type=meat-and-filler&paras=5&format=text' >> VajaBash/file1_old.txt
 # ali
-curl -s http://metaphorpsum.com/paragraphs/3/5 >> VajaBash/file1_old.txt
+curl -s 'https://baconipsum.com/api/?type=meat-and-filler&paras=5&format=text' >> VajaBash/file1_old.txt
 ```
 
 3. V `file2_old.txt` zapišite niz:
