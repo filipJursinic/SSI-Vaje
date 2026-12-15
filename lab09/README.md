@@ -215,7 +215,6 @@ chmod 700 ~/.ssh
 ssh-keygen -t ed25519 -f ~/.ssh/id_ed25519 -N ""
 cat ~/.ssh/id_ed25519.pub >> ~/.ssh/authorized_keys
 chmod 600 ~/.ssh/authorized_keys
-ssh -o StrictHostKeyChecking=accept-new localhost echo OK
 ```
 
 ### Skripta za domačo mapo
